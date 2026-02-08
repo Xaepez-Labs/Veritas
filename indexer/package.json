@@ -1,0 +1,12 @@
+{
+  "name": "veritas-indexer",
+  "version": "1.0.0",
+  "description": "Simple event indexer for Veritas Protocol",
+  "main": "service.js",
+  "scripts": {
+    "start": "node service.js"
+  },
+  "dependencies": {
+    "ethers": "^6.10.0"
+  }
+}
